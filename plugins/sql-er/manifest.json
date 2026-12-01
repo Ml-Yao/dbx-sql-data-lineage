@@ -3,7 +3,7 @@
   "manifest_version": 1,
   "id": "com.liuli.sql-er",
   "name": "SQL 数据脉络",
-  "version": "0.2.13",
+  "version": "0.2.14",
   "publisher": "liuli",
   "description": "SQL 逻辑阅读、字段溯源与物理表关系分析。展开 CTE 和子查询，按数据库及板块保存关系库，支持选择同步、手工维护和字典关联查询及导出。沿用原插件数据存储，升级保留数据字典。",
   "icon": "assets/plugin.svg",
